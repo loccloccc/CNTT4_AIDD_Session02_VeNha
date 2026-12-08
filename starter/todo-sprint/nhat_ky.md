@@ -4,6 +4,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 
 | Lượt | Phần | Commit trước khi giao | Chế độ | Tệp agent đổi | Kết quả npm test | Quyết định | Lý do và bằng chứng |
 |---|---|---|---|---|---|---|---|
+|1  | A |4fe9381 | Hỏi trước | src/filters.js | 14 test, 7 pass, 7 fail | Giữ | 3/3 test Phần A đạt, các test còn lỗi thuộc B, C, D chưa triển khai |
 
 ## Yêu cầu đã gửi
 
