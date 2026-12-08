@@ -6,6 +6,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 |---|---|---|---|---|---|---|---|
 |1  | A |4fe9381 | Hỏi trước | src/filters.js | 14 test, 7 pass, 7 fail | Giữ | 3/3 test Phần A đạt, các test còn lỗi thuộc B, C, D chưa triển khai |
 | 2 | B | 71b3669 | Hỏi trước | src/report.js | 14 test, 9 pass, 5 fail | Giữ | 2/2 test Phần B đạt, Phần A tiếp tục đạt; các test còn lỗi thuộc C, D chưa triển khai |
+| 3 | C | 71b3669 | Hỏi trước | src/tasks.js | 14 test, 12 pass, 2 fail | Giữ | 3/3 test Phần C đạt; A, B tiếp tục đạt; 2 test còn lỗi thuộc Phần D chưa triển khai |
 
 ## Yêu cầu đã gửi
 
